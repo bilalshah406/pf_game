@@ -254,15 +254,4 @@ Other cars moving:
 
 ![Gameplay](screenshot_gameplay.png)
 
-## Future Improvements
 
-- AUTO mode with BFS shortest path
-- Overtake bonus +1
-- Yellow taxi moves faster than Red taxi
-- 35% buildings with full reachability check
-
-## Submission
-
-File should be named: `260201032_project.cpp`
-Every file starts with Name, Student ID and Section in comments.
-Submit zip with .cpp files only, no binaries.
